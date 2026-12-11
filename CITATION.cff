@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Meta-Optics, please cite it as below."
+type: software
+title: Meta-Optics
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Unofficial field guide for pairing, charging, resetting, and troubleshooting Ray-Ban Meta smart glasses."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Meta-Optics"
+url: "https://museaibot.github.io/Meta-Optics/"
+license: MIT
+keywords:
+  - guide
+  - muse-ai
+  - museai
+  - ray-ban-meta
+  - smart-glasses
+  - museaiagent
+  - museaiagentic
+  - museaiagents
