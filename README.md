@@ -15,4 +15,4 @@ Unofficial field guide for pairing, charging, resetting, and troubleshooting Ray
 - `CONTRIBUTING.md` — how to contribute.
 - `CITATION.cff` — how to cite this project.
 - `SECURITY.md` — how to report a vulnerability.
-- `assets/hero.svg` — the hero image for this page.
+
