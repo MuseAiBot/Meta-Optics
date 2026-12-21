@@ -1,6 +1,5 @@
 # Meta-Optics
 
-![Meta-Optics](assets/hero.svg)
 
 Unofficial field guide for pairing, charging, resetting, and troubleshooting Ray-Ban Meta smart glasses.
 
